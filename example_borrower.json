@@ -1,0 +1,9 @@
+{
+  "name": "Example Logistics Co (equipment loan)",
+  "revenue": [2400000, 2650000, 2500000],
+  "ebitda": [310000, 345000, 300000],
+  "loan": {"principal": 600000, "years": 5, "rate": 0.095, "variable": false},
+  "other_debt_service": 60000,
+  "fixed_cost_share": 0.6,
+  "policy_min_dscr": 1.2
+}
